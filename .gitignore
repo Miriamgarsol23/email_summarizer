@@ -1,0 +1,14 @@
+# Autora: Miriam García Sollo
+
+# Secretos - NUNCA subir esto al repositorio
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Sistema
+.DS_Store
+Thumbs.db
